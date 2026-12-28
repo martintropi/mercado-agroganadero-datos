@@ -5,11 +5,11 @@
   "OP": 0,
   "INMAG": 0,
   "IGMAG": 0,
-  "ÍNDICE ARREND.": 1,
+  "ÍNDICE ARREND.": 2,
   "DTe a MAG": 0,
-  "fecha_reporte": "28/12/2026 00:35",
+  "fecha_reporte": "28/12/2026 07:43",
   "metadata": {
-    "fecha_actualizacion": "2026-12-28T00:35:20.262013",
+    "fecha_actualizacion": "2026-12-28T07:43:47.273200",
     "fuente": "https://www.mercadoagroganadero.com.ar/dll/inicio.dll",
     "descripcion": "Datos del dashboard principal del Mercado Agroganadero"
   }
