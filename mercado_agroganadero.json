@@ -1,15 +1,15 @@
 {
-  "CAMIONES": 1,
-  "CABEZAS": 0,
-  "CAB.SEMANA": 0,
-  "OP": 0,
-  "INMAG": 0,
-  "IGMAG": 0,
-  "ÍNDICE ARREND.": 2,
+  "CAMIONES": 5,
+  "CABEZAS": 57,
+  "CAB.SEMANA": 57,
+  "OP": 100,
+  "INMAG": 0.0,
+  "IGMAG": 0.0,
+  "ÍNDICE ARREND.": 0.0,
   "DTe a MAG": 0,
-  "fecha_reporte": "28/12/2026 07:43",
+  "fecha_reporte": "28/12/2026 18:33",
   "metadata": {
-    "fecha_actualizacion": "2026-12-28T07:43:47.273200",
+    "fecha_actualizacion": "2026-12-28T18:33:39.417562",
     "fuente": "https://www.mercadoagroganadero.com.ar/dll/inicio.dll",
     "descripcion": "Datos del dashboard principal del Mercado Agroganadero"
   }
